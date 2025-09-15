@@ -1,0 +1,53 @@
+<div class="dashboard-container">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <h1>FP Dashboard</h1>
+    </div>
+
+    <div class="navbar-actions">
+      @if (canAccessManagement()) {
+        <button class="btn btn-primary" (click)="navigateToAppointmentManagement()">
+          Appointment Management
+        </button>
+        <button class="btn btn-primary" (click)="navigateToPatientManagement()">
+          Patient Management
+        </button>
+        <button class="btn btn-primary" (click)="navigateToProviderManagement()">
+          Provider Management
+        </button>
+        <button class="btn btn-primary" (click)="navigateToVisitManagement()">
+          Visit Management
+        </button>
+      }
+      <button class="btn btn-secondary" (click)="logout()">
+        Logout
+      </button>
+    </div>
+  </nav>
+
+  <div class="dashboard-content">
+    @if (currentUser) {
+      <div class="user-info">
+        <div class="info-card">
+          <div class="info-label">Name</div>
+          <div class="info-value">{{ currentUser.Firstname }} {{ currentUser.Lastname }}</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Role</div>
+          <div class="info-value role-badge">{{ currentUser.Role | titlecase }}</div>
+        </div>
+      </div>
+    } @else {
+      <div class="user-info">
+        <div class="info-card">
+          <div class="info-label">Name</div>
+          <div class="info-value">Loading...</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Role</div>
+          <div class="info-value">Loading...</div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
