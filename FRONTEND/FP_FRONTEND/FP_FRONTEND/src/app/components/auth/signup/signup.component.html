@@ -1,0 +1,150 @@
+<div class="signup-container">
+  <div class="signup-card">
+    <h2>Sign Up</h2>
+    
+    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstname">First Name:</label>
+          <input 
+            type="text" 
+            id="firstname" 
+            formControlName="Firstname"
+            class="form-control"
+            placeholder="Enter your first name"
+            appAlphabetsOnly
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="lastname">Last Name:</label>
+          <input 
+            type="text" 
+            id="lastname" 
+            formControlName="Lastname"
+            class="form-control"
+            placeholder="Enter your last name"
+            appAlphabetsOnly
+          >
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input 
+          type="email" 
+          id="email" 
+          formControlName="email"
+          class="form-control"
+          placeholder="Enter your email"
+        >
+        @if(signupForm.controls['email'].hasError('email')) {
+          <div class="error-message">
+            Please enter a valid email address.
+          </div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone:</label>
+        <input 
+          type="tel" 
+          id="phone" 
+          formControlName="phone"
+          class="form-control"
+          placeholder="Enter your phone number"
+        >
+        @if(signupForm.controls['phone'].hasError('maxlength') || signupForm.controls['phone'].hasError('minlength') || signupForm.controls['phone'].hasError('pattern')) {
+          <div class="error-message">
+            Please enter a valid phone number.
+          </div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="address">Address:</label>
+        <textarea 
+          id="address" 
+          formControlName="address"
+          class="form-control"
+          placeholder="Enter your address"
+          rows="3"
+        ></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="role">Role:</label>
+        <select 
+          id="role" 
+          formControlName="Role"
+          class="form-control"
+        >
+          <option value="staff">Staff</option>
+          <option value="admin">Admin</option>
+          <option value="clinician">Clinician</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input 
+          type="password" 
+          id="password" 
+          formControlName="PasswordHash"
+          class="form-control"
+          placeholder="Enter your password"
+        >
+        @if(signupForm.controls['PasswordHash'].hasError('minlength')) {
+          <div class="error-message">
+            Password must be at least 6 characters long.
+          </div>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password:</label>
+        <input 
+          type="password" 
+          id="confirmPassword" 
+          formControlName="ConfirmPassword"
+          class="form-control"
+          placeholder="Confirm your password"
+        >
+        @if (signupForm.errors?.['passwordMismatch'] && signupForm.get('ConfirmPassword')?.touched) {
+          <div class="error-message">
+            Passwords do not match.
+          </div>
+        }
+
+      </div>
+
+      @if (errorMessage) {
+        <div class="error-message">
+          {{ errorMessage }}
+        </div>
+      }
+
+      @if (successMessage) {
+        <div class="success-message">
+          {{ successMessage }}
+        </div>
+      }
+
+      <button 
+        type="submit" 
+        class="btn btn-primary" 
+        [disabled]="isLoading || !signupForm.valid"
+      >
+        @if (isLoading) {
+          <span>Creating Account...</span>
+        } @else {
+          <span>Sign Up</span>
+        }
+      </button>
+    </form>
+
+    <div class="login-link">
+      <p>Already have an account? <a (click)="navigateToLogin()">Login here</a></p>
+    </div>
+  </div>
+</div>

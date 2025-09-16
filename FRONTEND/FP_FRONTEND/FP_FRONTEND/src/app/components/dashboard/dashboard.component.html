@@ -1,0 +1,31 @@
+<app-navbar></app-navbar>
+<div class="dashboard-container">
+  <div class="header">
+  <h2>DashBoard</h2>
+  </div>
+  <div class="dashboard-content">
+    @if (currentUser) {
+      <div class="user-info">
+        <div class="info-card">
+          <div class="info-label">Name</div>
+          <div class="info-value">{{ currentUser.Firstname | titlecase}} {{ currentUser.Lastname | titlecase}}</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Role</div>
+          <div class="info-value role-badge">{{ currentUser.Role | titlecase }}</div>
+        </div>
+      </div>
+    } @else {
+      <div class="user-info">
+        <div class="info-card">
+          <div class="info-label">Name</div>
+          <div class="info-value">Loading...</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">Role</div>
+          <div class="info-value">Loading...</div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,26 @@
+<div class="bill-container">
+  <h2>@if(isUpdateMode) { Update Bill } @else { Create Bill }</h2>
+
+  <div class="messages">
+    @if(errorMessage) { <div class="error">{{ errorMessage }}</div> }
+    @if(successMessage) { <div class="success">{{ successMessage }}</div> }
+  </div>
+
+  <form [formGroup]="billForm" (ngSubmit)="submitBill()">
+    <div class="actions">
+      <button mat-raised-button color="primary" type="submit">
+        @if(isUpdateMode) { Update Bill } @else { Create Bill }
+      </button>
+
+      <button mat-raised-button color="accent" type="button" (click)="finalizeBill()" 
+              [disabled]="!bill || bill?.IsFinalized">
+        @if(bill?.IsFinalized) { Finalized } @else { Finalize Bill }
+      </button>
+
+      <button mat-raised-button color="warn" type="button" (click)="manageLineItems()" 
+              [disabled]="!bill || bill?.IsFinalized">
+        Manage Line Items
+      </button>
+    </div>
+  </form>
+</div>

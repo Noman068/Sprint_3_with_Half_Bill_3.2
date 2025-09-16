@@ -1,0 +1,45 @@
+<nav class="navbar">
+  <div class="navbar-actions">
+
+    <div>
+    @if (Role === 'admin' || Role === 'staff') {
+     <button class="btn btn-primary" routerLink="/dashboard">
+        DashBoard
+      </button>
+      <button class="btn btn-primary" routerLink="/appointment-management">
+        Appointment Management
+      </button>
+      <button class="btn btn-primary" routerLink="/patient-management">
+        Patient Management
+      </button>
+      <button class="btn btn-primary" routerLink="/provider-management">
+        Provider Management
+      </button>
+      <button class="btn btn-primary" routerLink="/visits">
+        Visit Management
+      </button>
+      
+    }
+
+
+     @if (Role === 'clinician') {
+      <button class="btn btn-primary" routerLink="/dashboard">
+        DashBoard
+      </button>
+      <button class="btn btn-primary" routerLink="/appointment-management">
+        Appointment Management
+      </button>
+      <button class="btn btn-primary" routerLink="/visits">
+        Visit Management
+      </button>
+    }
+
+   </div>
+
+    <div>
+    <button class="btn btn-secondary" (click)="logout()" routerLink="/login">
+      Logout
+    </button>
+    </div>
+  </div>
+</nav>

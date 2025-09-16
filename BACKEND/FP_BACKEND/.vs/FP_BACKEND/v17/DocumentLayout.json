@@ -1,0 +1,1401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\visitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\visitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\providercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\providercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\billrepo\\billrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\billrepo\\billrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\infrastructure\\registerar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\infrastructure\\registerar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\billcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\billcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\tokengenerator\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\tokengenerator\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\patientvalidators\\createpatientrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\patientvalidators\\createpatientrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\visitvalidators\\finalizevisitrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\visitvalidators\\finalizevisitrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\visitvalidators\\updatevisitrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\visitvalidators\\updatevisitrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\visitvalidators\\createvisitrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\visitvalidators\\createvisitrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\dtos\\visitdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\visitdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\providervalidators\\updateproviderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\providervalidators\\updateproviderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\providervalidators\\createproviderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\providervalidators\\createproviderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\dtos\\providerdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\providerdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\patientvalidators\\updatepatientrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\patientvalidators\\updatepatientrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\authvalidators\\signuprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\authvalidators\\signuprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\patientvalidators\\deletepatientrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\patientvalidators\\deletepatientrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\dtos\\patientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\patientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\deletebilllineitemrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\deletebilllineitemrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\updatebilllineitemrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\updatebilllineitemrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\createbilllineitemrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\createbilllineitemrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\deletebillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\deletebillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\updatebillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\updatebillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\finalizebillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\finalizebillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\billvalidators\\createbillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\billvalidators\\createbillrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\dtos\\billdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\billdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\authvalidators\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\authvalidators\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\appointmentvalidators\\updateappointmentstatusdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\appointmentvalidators\\updateappointmentstatusdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\appointmentvalidators\\appointmentdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\appointmentvalidators\\appointmentdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\validators\\appointmentvalidators\\createappointmentdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\validators\\appointmentvalidators\\createappointmentdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\dtos\\appointmentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\appointmentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\fp_backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\fp_backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\billlineitemrepo\\billlineitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\billlineitemrepo\\billlineitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\billlineitemrepo\\ibilllineitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\billlineitemrepo\\ibilllineitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\billrepo\\ibillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\billrepo\\ibillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\billlineitemser\\billlineitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\billlineitemser\\billlineitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\visitrepo\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\visitrepo\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\billser\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\billser\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\billser\\ibillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\billser\\ibillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\billlineitemser\\ibilllineitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\billlineitemser\\ibilllineitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\visitrepo\\ivisitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\visitrepo\\ivisitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\controllers\\billlineitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\billlineitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\visitser\\visitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\visitser\\visitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\appointmentrepo\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\appointmentrepo\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\appointmentser\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\appointmentser\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\appointmentrepo\\iappointmentrepositorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\appointmentrepo\\iappointmentrepositorycs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\appointmentser\\iappoinmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\appointmentser\\iappoinmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\visitser\\ivisitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\visitser\\ivisitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\patientser\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\patientser\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\patientser\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\patientser\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\providerser\\iproviderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\providerser\\iproviderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\providerser\\providerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\providerser\\providerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\authser\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\authser\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\authser\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\authser\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\auditser\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\auditser\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\auditrepo\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\auditrepo\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\providerrepo\\iproviderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\providerrepo\\iproviderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\providerrepo\\providerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\providerrepo\\providerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\patientrepo\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\patientrepo\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\patientrepo\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\patientrepo\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\models\\domain\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\dbhelper\\connection\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\dbhelper\\connection\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\dbhelper\\connection\\isqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\dbhelper\\connection\\isqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\dbhelper\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\dbhelper\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\authrepo\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\authrepo\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\authrepo\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\authrepo\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\services\\auditser\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\auditser\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\downloads\\sprint_3_with_half_bill\\backend\\fp_backend\\fp_backend\\repositories\\auditrepo\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\auditrepo\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BillController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\BillController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\BillController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\BillController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\BillController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:21:09.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\User.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\User.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\User.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:54:19.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "RelativeToolTip": "FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T14:07:04.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T07:41:31.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Bill.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Bill.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Bill.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Bill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:21:34.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillRepo\\BillRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\BillRepo\\BillRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillRepo\\BillRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\BillRepo\\BillRepository.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAQwFgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:22:33.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwDoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T21:11:58.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAowG4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T16:14:17.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProviderController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\ProviderController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\ProviderController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\ProviderController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\ProviderController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T21:10:51.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VisitController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\VisitController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\VisitController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\VisitController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\VisitController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:04:19.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreatePatientRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\PatientValidators\\CreatePatientRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\PatientValidators\\CreatePatientRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\PatientValidators\\CreatePatientRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\PatientValidators\\CreatePatientRequestValidator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:47:11.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateVisitRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\VisitValidators\\UpdateVisitRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\VisitValidators\\UpdateVisitRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\VisitValidators\\UpdateVisitRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\VisitValidators\\UpdateVisitRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:56:23.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Program.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Program.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Program.cs",
+              "RelativeToolTip": "FP_BACKEND\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:46:11.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Registerar.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "RelativeToolTip": "FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:59:13.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\appsettings.json",
+              "RelativeDocumentMoniker": "FP_BACKEND\\appsettings.json",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\appsettings.json",
+              "RelativeToolTip": "FP_BACKEND\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T12:46:41.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateProviderRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\ProviderValidators\\CreateProviderRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\ProviderValidators\\CreateProviderRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\ProviderValidators\\CreateProviderRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\ProviderValidators\\CreateProviderRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:54:38.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateProviderRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\ProviderValidators\\UpdateProviderRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\ProviderValidators\\UpdateProviderRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\ProviderValidators\\UpdateProviderRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\ProviderValidators\\UpdateProviderRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:55:10.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateVisitRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\VisitValidators\\CreateVisitRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\VisitValidators\\CreateVisitRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\VisitValidators\\CreateVisitRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\VisitValidators\\CreateVisitRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:55:56.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FinalizeVisitRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\VisitValidators\\FinalizeVisitRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\VisitValidators\\FinalizeVisitRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\VisitValidators\\FinalizeVisitRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\VisitValidators\\FinalizeVisitRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:00:15.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DeletePatientRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\PatientValidators\\DeletePatientRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\PatientValidators\\DeletePatientRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\PatientValidators\\DeletePatientRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\PatientValidators\\DeletePatientRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:48:21.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdatePatientRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\PatientValidators\\UpdatePatientRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\PatientValidators\\UpdatePatientRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\PatientValidators\\UpdatePatientRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\PatientValidators\\UpdatePatientRequestValidator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA9wCgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:47:57.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeleteBillLineItemRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\DeleteBillLineItemRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\DeleteBillLineItemRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\DeleteBillLineItemRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\DeleteBillLineItemRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:46:12.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VisitDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\VisitDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\VisitDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\VisitDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\VisitDtos.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:46:41.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UpdateBillLineItemRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\UpdateBillLineItemRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\UpdateBillLineItemRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\UpdateBillLineItemRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\UpdateBillLineItemRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:45:38.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SignupRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AuthValidators\\SignupRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\AuthValidators\\SignupRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AuthValidators\\SignupRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\AuthValidators\\SignupRequestValidator.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCAAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:40:50.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProviderDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\ProviderDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\ProviderDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\ProviderDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\ProviderDtos.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA5wD8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:24:00.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateBillLineItemRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\CreateBillLineItemRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\CreateBillLineItemRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\CreateBillLineItemRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\CreateBillLineItemRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:45:15.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteBillRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\DeleteBillRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\DeleteBillRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\DeleteBillRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\DeleteBillRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:44:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateBillRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\UpdateBillRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\UpdateBillRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\UpdateBillRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\UpdateBillRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:44:33.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FinalizeBillRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\FinalizeBillRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\FinalizeBillRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\FinalizeBillRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\FinalizeBillRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:44:06.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PatientDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\PatientDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\PatientDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\PatientDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\PatientDtos.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:03:05.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateBillRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\CreateBillRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\BillValidators\\CreateBillRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\BillValidators\\CreateBillRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\BillValidators\\CreateBillRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:43:43.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AuthValidators\\LoginRequestValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\AuthValidators\\LoginRequestValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AuthValidators\\LoginRequestValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\AuthValidators\\LoginRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:40:20.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateAppointmentStatusDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AppointmentValidators\\UpdateAppointmentStatusDtoValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\AppointmentValidators\\UpdateAppointmentStatusDtoValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AppointmentValidators\\UpdateAppointmentStatusDtoValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\AppointmentValidators\\UpdateAppointmentStatusDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:38:21.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppointmentDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AppointmentValidators\\AppointmentDtoValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\AppointmentValidators\\AppointmentDtoValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AppointmentValidators\\AppointmentDtoValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\AppointmentValidators\\AppointmentDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:37:56.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateAppointmentDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AppointmentValidators\\CreateAppointmentDtoValidator.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Validators\\AppointmentValidators\\CreateAppointmentDtoValidator.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Validators\\AppointmentValidators\\CreateAppointmentDtoValidator.cs",
+              "RelativeToolTip": "FP_BACKEND\\Validators\\AppointmentValidators\\CreateAppointmentDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:33:12.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FP_BACKEND.csproj",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\FP_BACKEND.csproj",
+              "RelativeDocumentMoniker": "FP_BACKEND\\FP_BACKEND.csproj",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\FP_BACKEND.csproj",
+              "RelativeToolTip": "FP_BACKEND\\FP_BACKEND.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T13:54:35.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IBillLineItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillLineItemRepo\\IBillLineItemRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\BillLineItemRepo\\IBillLineItemRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillLineItemRepo\\IBillLineItemRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\BillLineItemRepo\\IBillLineItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:33:18.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BillDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\BillDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\BillDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\BillDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\BillDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:21:49.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BillLineItemService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillLineItemSer\\BillLineItemService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\BillLineItemSer\\BillLineItemService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillLineItemSer\\BillLineItemService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\BillLineItemSer\\BillLineItemService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDkAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:36:21.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:54:45.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IBillRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillRepo\\IBillRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\BillRepo\\IBillRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillRepo\\IBillRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\BillRepo\\IBillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:22:46.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "VisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\VisitRepo\\VisitRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\VisitRepo\\VisitRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\VisitRepo\\VisitRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\VisitRepo\\VisitRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvyAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:52:56.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Appointment.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Appointment.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Appointment.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:22:43.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppointmentDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\AppointmentDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\AppointmentDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\AppointmentDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\AppointmentDtos.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywCMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:25:00.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BillLineItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillLineItemRepo\\BillLineItemRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\BillLineItemRepo\\BillLineItemRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\BillLineItemRepo\\BillLineItemRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\BillLineItemRepo\\BillLineItemRepository.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwIYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:33:09.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FP_BACKEND\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T18:18:48.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BillService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillSer\\BillService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\BillSer\\BillService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillSer\\BillService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\BillSer\\BillService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:20:32.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IBillLineItemService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillLineItemSer\\IBillLineItemService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\BillLineItemSer\\IBillLineItemService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillLineItemSer\\IBillLineItemService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\BillLineItemSer\\IBillLineItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:36:28.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IVisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\VisitRepo\\IVisitRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\VisitRepo\\IVisitRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\VisitRepo\\IVisitRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\VisitRepo\\IVisitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:51:31.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IBillService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillSer\\IBillService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\BillSer\\IBillService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\BillSer\\IBillService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\BillSer\\IBillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:20:28.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "BillLineItemController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\BillLineItemController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\BillLineItemController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\BillLineItemController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\BillLineItemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:18:09.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "VisitService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\VisitSer\\VisitService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\VisitSer\\VisitService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\VisitSer\\VisitService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\VisitSer\\VisitService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:03:30.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AppointmentRepo\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\AppointmentRepo\\AppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AppointmentRepo\\AppointmentRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\AppointmentRepo\\AppointmentRepository.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwFUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:47:18.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AppointmentSer\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\AppointmentSer\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AppointmentSer\\AppointmentService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\AppointmentSer\\AppointmentService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwFEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T21:04:58.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Visit.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Visit.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Visit.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Visit.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Visit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T00:45:34.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IAppointmentRepositorycs.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AppointmentRepo\\IAppointmentRepositorycs.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\AppointmentRepo\\IAppointmentRepositorycs.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AppointmentRepo\\IAppointmentRepositorycs.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\AppointmentRepo\\IAppointmentRepositorycs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:46:06.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IAppoinmentService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AppointmentSer\\IAppoinmentService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\AppointmentSer\\IAppoinmentService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AppointmentSer\\IAppoinmentService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\AppointmentSer\\IAppoinmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T21:03:54.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IVisitService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\VisitSer\\IVisitService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\VisitSer\\IVisitService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\VisitSer\\IVisitService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\VisitSer\\IVisitService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:03:01.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuthSer\\AuthService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\AuthSer\\AuthService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuthSer\\AuthService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\AuthSer\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:20:12.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\PatientSer\\IPatientService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\PatientSer\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\PatientSer\\IPatientService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\PatientSer\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:41:29.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\PatientSer\\PatientService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\PatientSer\\PatientService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\PatientSer\\PatientService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\PatientSer\\PatientService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAA3wE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:42:24.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuthSer\\IAuthService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\AuthSer\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuthSer\\IAuthService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\AuthSer\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:20:29.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuditSer\\AuditService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\AuditSer\\AuditService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuditSer\\AuditService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\AuditSer\\AuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:16:12.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ProviderService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\ProviderSer\\ProviderService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\ProviderSer\\ProviderService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\ProviderSer\\ProviderService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\ProviderSer\\ProviderService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T21:02:40.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IProviderService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\ProviderSer\\IProviderService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\ProviderSer\\IProviderService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\ProviderSer\\IProviderService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\ProviderSer\\IProviderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T21:01:32.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "AuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuditRepo\\AuditRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\AuditRepo\\AuditRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuditRepo\\AuditRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\AuditRepo\\AuditRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:12:06.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IProviderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\ProviderRepo\\IProviderRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\ProviderRepo\\IProviderRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\ProviderRepo\\IProviderRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\ProviderRepo\\IProviderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:37:49.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ProviderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\ProviderRepo\\ProviderRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\ProviderRepo\\ProviderRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\ProviderRepo\\ProviderRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\ProviderRepo\\ProviderRepository.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAowN8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:38:04.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Patient.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Patient.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Patient.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T00:40:37.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Audit.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:32:51.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Provider.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Provider.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Provider.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Provider.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Provider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T20:22:01.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\PatientRepo\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\PatientRepo\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\PatientRepo\\PatientRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\PatientRepo\\PatientRepository.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAowLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:25:06.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\PatientRepo\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\PatientRepo\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\PatientRepo\\IPatientRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\PatientRepo\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:24:23.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ISqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "RelativeToolTip": "FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:12:42.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "RelativeToolTip": "FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:02:54.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:13:03.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuthRepo\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\AuthRepo\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuthRepo\\AuthRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\AuthRepo\\AuthRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:13:39.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuthRepo\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\AuthRepo\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuthRepo\\IAuthRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\AuthRepo\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:13:47.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IAuditService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuditSer\\IAuditService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\AuditSer\\IAuditService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\AuditSer\\IAuditService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\AuditSer\\IAuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:16:18.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "IAuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuditRepo\\IAuditRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\AuditRepo\\IAuditRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\Downloads\\Sprint_3_with_Half_Bill\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\AuditRepo\\IAuditRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\AuditRepo\\IAuditRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:12:26.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+USE [care_6612];
+GO
+
+-- Add Provider
+IF OBJECT_ID('DBO.STP_ADD_PROVIDER', 'P') IS NOT NULL
+    DROP PROCEDURE DBO.STP_ADD_PROVIDER;
+GO
+CREATE PROCEDURE DBO.STP_ADD_PROVIDER
+    @FirstName VARCHAR(50),
+    @LastName VARCHAR(50),
+    @Email VARCHAR(50),
+    @Phone VARCHAR(25),
+    @EmergencyPhone VARCHAR(50)
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    INSERT INTO DBO.PROVIDERS
+        (FirstName, LastName, Email, Phone, Emergency_Phone, StartTime, EndTime, BreakStart, BreakEnd)
+    VALUES
+        (@FirstName, @LastName, @Email, @Phone, @EmergencyPhone,'09:00', '17:00', '12:00', '13:00');
+
+        SELECT CAST(SCOPE_IDENTITY() AS INT);
+END
+GO
+
+
+-- Update Provider
+IF OBJECT_ID('DBO.STP_UPDATE_PROVIDER', 'P') IS NOT NULL
+    DROP PROCEDURE DBO.STP_UPDATE_PROVIDER;
+GO
+
+CREATE PROCEDURE DBO.STP_UPDATE_PROVIDER
+    @ProviderId INT,
+    @FirstName VARCHAR(50),
+    @LastName VARCHAR(50),
+    @Email VARCHAR(50),
+    @Phone VARCHAR(25),
+    @EmergencyPhone VARCHAR(50)
+   
+AS
+BEGIN
+    UPDATE DBO.PROVIDERS
+    SET FirstName = @FirstName,
+        LastName = @LastName,
+        Email = @Email,
+        Phone = @Phone,
+        Emergency_Phone = @EmergencyPhone
+       
+    WHERE ProviderId = @ProviderId;
+END
+GO
+
+
+-- Delete Provider
+IF OBJECT_ID('DBO.STP_DELETE_PROVIDER', 'P') IS NOT NULL
+    DROP PROCEDURE DBO.STP_DELETE_PROVIDER;
+GO
+
+CREATE PROCEDURE DBO.STP_DELETE_PROVIDER
+    @ProviderId INT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    DELETE FROM DBO.PROVIDERS
+    WHERE ProviderId = @ProviderId;
+END
+GO
+
+
+-- Get All Providers
+IF OBJECT_ID('DBO.STP_GET_PROVIDERS', 'P') IS NOT NULL
+    DROP PROCEDURE DBO.STP_GET_PROVIDERS;
+GO
+
+CREATE PROCEDURE DBO.STP_GET_PROVIDERS
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT * FROM DBO.PROVIDERS;
+END
+GO
+
+
+-- Get Provider by Id
+IF OBJECT_ID('DBO.STP_GET_PROVIDER_BY_ID', 'P') IS NOT NULL
+    DROP PROCEDURE DBO.STP_GET_PROVIDER_BY_ID;
+GO
+
+CREATE PROCEDURE DBO.STP_GET_PROVIDER_BY_ID
+    @ProviderId INT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT * FROM DBO.PROVIDERS
+    WHERE ProviderId = @ProviderId;
+END
+GO
+
+--Search_Provider_By_Name
+
+IF OBJECT_ID('DBO.STP_SEARCH_PROVIDER_BY_NAME', 'P') IS NOT NULL
+    DROP PROCEDURE DBO.STP_SEARCH_PROVIDER_BY_NAME;
+GO
+CREATE PROCEDURE DBO.STP_SEARCH_PROVIDER_BY_NAME
+    @FULLNAME VARCHAR(100)
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT *
+    FROM DBO.PROVIDERS
+    WHERE (FIRSTNAME + ' ' + LASTNAME) LIKE '%' + @FULLNAME + '%';
+END
+GO

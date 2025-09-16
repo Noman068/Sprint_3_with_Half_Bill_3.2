@@ -1,0 +1,35 @@
+<div class="bill-line-item-container">
+  <h2>Bill Line Items</h2>
+
+  <div class="messages">
+    @if(errorMessage) { <div class="error">{{ errorMessage }}</div> }
+    @if(successMessage) { <div class="success">{{ successMessage }}</div> }
+  </div>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <input type="text" placeholder="Description" formControlName="Description" [disabled]="billFinalized" />
+    <input type="number" placeholder="Quantity" formControlName="Quantity" [disabled]="billFinalized" />
+    <input type="number" placeholder="Unit Price" formControlName="UnitPrice" [disabled]="billFinalized" />
+
+    <div class="form-actions">
+      <button mat-raised-button color="primary" type="submit" [disabled]="billFinalized">
+        @if(isUpdateMode) { Update Line Item } @else { Add Line Item }
+      </button>
+      <button mat-raised-button color="warn" type="button" (click)="resetForm()">Cancel</button>
+    </div>
+  </form>
+
+  <table mat-table [dataSource]="lineItems" class="mat-elevation-z8">
+    @for(item of lineItems; track item.LineItemId) {
+      <tr>
+        <td>{{ item.Description }}</td>
+        <td>{{ item.Quantity }}</td>
+        <td>{{ item.UnitPrice | currency }}</td>
+        <td>{{ getTotal(item) | currency }}</td>
+        <td>
+          <button mat-button color="primary" (click)="editLineItem(item)" [disabled]="billFinalized">Edit</button>
+        </td>
+      </tr>
+    }
+  </table>
+</div>
